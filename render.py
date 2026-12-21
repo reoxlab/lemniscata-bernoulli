@@ -22,7 +22,7 @@ CREMA = (245, 238, 225); GRIS = (170, 165, 155); ROSA = (232, 116, 133)
 CIAN = (94, 200, 216)
 MED = mediciones(); X, Y = curva(3000)
 AQUI = Path(__file__).parent
-CX, CY, ESC = 540, 920, 158.0  # centro y px por metro
+CX, CY, ESC = 540, 900, 172.0  # centro y px por metro
 
 
 def fuente(tam, mono=False):
@@ -33,7 +33,12 @@ def fuente(tam, mono=False):
         "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf")
     for r in rutas:
         if Path(r).exists():
-            return ImageFont.truetype(r, tam)
+            f = ImageFont.truetype(r, tam)
+            try:
+                f.set_variation_by_name("Bold")
+            except Exception:
+                pass
+            return f
     return ImageFont.load_default()
 
 
