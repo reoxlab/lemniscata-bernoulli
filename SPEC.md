@@ -1,0 +1,5 @@
+# SPEC — lemniscata-bernoulli
+Publicación: mié 9 jun 2027 19:00 CST (hueco tras elipse-focos 8 jun). Fuente interna: reel FB Euler's Classroom 4761376080854975 (sin crédito en vídeo/textos).
+Formato: 45,0 s, 1080x1920, 30 fps, español, SI, logo v2 cabecera, tarjeta solo al final, sin narración, clásica techno famosa por slug MD5%10 (índice 6, Mozart Nachtmusik), crédito «Música clásica de dominio público, sintetizada en código», Python/NumPy en pantalla.
+Contenido medido: lemniscata de Bernoulli (x²+y²)²=2c²(x²−y²), focos (±2,0) m, producto de distancias constante 4 m² verificado numéricamente (error máx), contraste con elipse (suma constante vs producto constante), área 2c² y longitud de arco integrada numéricamente. Gancho 0-3 s, código breve a mitad, veredicto, 1 cifra por plano, curva grande llenando 9:16.
+Repo Magi ~/lemniscata-bernoulli dev, tests, funciones comentadas español. MP4+portada t=30 en ~/workspace/reoxlab/, textos borrador. NO programar redes sin aprobación de textos.
